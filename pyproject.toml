@@ -35,7 +35,7 @@ dev = [
     "pyannote-metrics>=4.3.0",
     "pyarrow>=26.0.1",
     "pytest>=9.2.0",
-    "pytest-regressions>=2.8.1",
+    "pytest-regressions>=3.1.1",
     "ruff>=0.17.7",
     "truststore>=0.10.5",
 ]
